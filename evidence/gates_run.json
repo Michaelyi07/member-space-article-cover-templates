@@ -1,0 +1,219 @@
+{
+  "root": "<repo-root>",
+  "gates": [
+    {
+      "gate": "G1_ac1_variants",
+      "status": "PASS",
+      "hero_count": 10,
+      "hero_columns": [
+        "event_preview",
+        "founder_podcast",
+        "member_stories",
+        "platform_news",
+        "resource_bulletin"
+      ],
+      "hero_layouts": [
+        "left-text-right-image",
+        "centered"
+      ],
+      "hero_size": "900x383",
+      "secondary_count": 5,
+      "secondary_columns": [
+        "event_preview",
+        "founder_podcast",
+        "member_stories",
+        "platform_news",
+        "resource_bulletin"
+      ],
+      "secondary_size": "200x200",
+      "errors": []
+    },
+    {
+      "gate": "G2_ac2_components",
+      "status": "PASS",
+      "component_types": 6,
+      "expected_types": [
+        "divider",
+        "subheading",
+        "quote",
+        "datacard",
+        "steps",
+        "cta"
+      ],
+      "step_variants": [
+        3,
+        4,
+        5
+      ],
+      "qr_placeholder_text": true,
+      "divider_size": "1080x120",
+      "cta_size": "1080x600",
+      "errors": []
+    },
+    {
+      "gate": "G3_ac3_samples",
+      "status": "PASS",
+      "sets": {
+        "set-1": {
+          "hero": 1,
+          "secondary": 1,
+          "in_article": 3,
+          "files": [
+            "datacard-1080x480-v1.png",
+            "divider-1080x120-v1.png",
+            "hero-platform_news-left-text-right-image-900x383-v1.png",
+            "quote-1080x360-v1.png",
+            "secondary-platform_news-200x200-v1.png"
+          ]
+        },
+        "set-2": {
+          "hero": 1,
+          "secondary": 1,
+          "in_article": 3,
+          "files": [
+            "hero-member_stories-centered-900x383-v1.png",
+            "quote-1080x360-v1.png",
+            "secondary-member_stories-200x200-v1.png",
+            "steps-4-1080x560-v1.png",
+            "subheading-1080x96-v1.png"
+          ]
+        },
+        "set-3": {
+          "hero": 1,
+          "secondary": 1,
+          "in_article": 3,
+          "files": [
+            "datacard-1080x480-v1.png",
+            "divider-1080x120-v1.png",
+            "hero-founder_podcast-left-text-right-image-900x383-v1.png",
+            "secondary-founder_podcast-200x200-v1.png",
+            "steps-5-1080x560-v1.png"
+          ]
+        }
+      },
+      "errors": []
+    },
+    {
+      "gate": "G4_ac4_mask_swap",
+      "status": "PASS",
+      "aspect_swap_distortion": 0,
+      "templates_checked": [
+        {
+          "template": "hero-platform_news-left-text-right-image-900x383-v1.svg",
+          "mask_bbox": [
+            "560",
+            "0",
+            "340",
+            "383"
+          ],
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        {
+          "template": "hero-member_stories-left-text-right-image-900x383-v1.svg",
+          "mask_bbox": [
+            "560",
+            "0",
+            "340",
+            "383"
+          ],
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        {
+          "template": "hero-event_preview-left-text-right-image-900x383-v1.svg",
+          "mask_bbox": [
+            "560",
+            "0",
+            "340",
+            "383"
+          ],
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        {
+          "template": "hero-resource_bulletin-left-text-right-image-900x383-v1.svg",
+          "mask_bbox": [
+            "560",
+            "0",
+            "340",
+            "383"
+          ],
+          "preserveAspectRatio": "xMidYMid slice"
+        },
+        {
+          "template": "hero-founder_podcast-left-text-right-image-900x383-v1.svg",
+          "mask_bbox": [
+            "560",
+            "0",
+            "340",
+            "383"
+          ],
+          "preserveAspectRatio": "xMidYMid slice"
+        }
+      ],
+      "swap_screenshots": [
+        "swap-hero-16to9.png",
+        "swap-hero-1to1.png",
+        "swap-hero-3to4.png"
+      ],
+      "ratios_covered": [
+        "16to9",
+        "1to1",
+        "3to4"
+      ],
+      "errors": []
+    },
+    {
+      "gate": "G5_brand_palette_font",
+      "status": "PASS",
+      "official_colors_present": [
+        "#1F2A44",
+        "#E4572E",
+        "#E8DCC8"
+      ],
+      "font_family": "Noto Sans SC",
+      "font_license": "SIL OFL 1.1",
+      "editable_text_counts": {
+        "cta-1080x600-v1.svg": 7,
+        "datacard-1080x480-v1.svg": 4,
+        "divider-1080x120-v1.svg": 1,
+        "hero-event_preview-centered-900x383-v1.svg": 3,
+        "hero-event_preview-left-text-right-image-900x383-v1.svg": 5,
+        "hero-founder_podcast-centered-900x383-v1.svg": 3,
+        "hero-founder_podcast-left-text-right-image-900x383-v1.svg": 5,
+        "hero-member_stories-centered-900x383-v1.svg": 3,
+        "hero-member_stories-left-text-right-image-900x383-v1.svg": 5,
+        "hero-platform_news-centered-900x383-v1.svg": 3,
+        "hero-platform_news-left-text-right-image-900x383-v1.svg": 5,
+        "hero-resource_bulletin-centered-900x383-v1.svg": 3,
+        "hero-resource_bulletin-left-text-right-image-900x383-v1.svg": 5,
+        "quote-1080x360-v1.svg": 3,
+        "secondary-event_preview-200x200-v1.svg": 1,
+        "secondary-founder_podcast-200x200-v1.svg": 1,
+        "secondary-member_stories-200x200-v1.svg": 1,
+        "secondary-platform_news-200x200-v1.svg": 1,
+        "secondary-resource_bulletin-200x200-v1.svg": 1,
+        "steps-3-1080x560-v1.svg": 11,
+        "steps-4-1080x560-v1.svg": 14,
+        "steps-5-1080x560-v1.svg": 17,
+        "subheading-1080x96-v1.svg": 1
+      },
+      "errors": []
+    },
+    {
+      "gate": "G6_length_limits",
+      "status": "PASS",
+      "hero_title_max": 16,
+      "secondary_name_max": 4,
+      "rejected_over_limit": {
+        "hero_17": true,
+        "secondary_5": true
+      }
+    },
+    {
+      "gate": "G7_naming_qr_discipline",
+      "status": "PASS",
+      "naming_pattern": "^[a-z0-9_-]+-\\d+x\\d+-v\\d+\\.(svg|png)$",
+      "errors": []
+    }
+  ],
+  "all_pass": true
+}

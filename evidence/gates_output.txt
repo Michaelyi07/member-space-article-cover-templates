@@ -1,0 +1,8 @@
+[PASS] G1_ac1_variants
+[PASS] G2_ac2_components
+[PASS] G3_ac3_samples
+[PASS] G4_ac4_mask_swap
+[PASS] G5_brand_palette_font
+[PASS] G6_length_limits
+[PASS] G7_naming_qr_discipline
+ALL_PASS

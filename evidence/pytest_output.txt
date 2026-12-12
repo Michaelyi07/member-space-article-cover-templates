@@ -1,0 +1,36 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0 -- <user-path>
+cachedir: .pytest_cache
+rootdir: <repo-root>
+configfile: pytest.ini
+plugins: anyio-4.16.0, cov-7.1.0
+collecting ... collected 26 items
+
+tests/test_gates.py::TestG1Variants::test_hero_5_columns_2_layouts_900x383 PASSED [  3%]
+tests/test_gates.py::TestG1Variants::test_secondary_5_columns_200x200 PASSED [  7%]
+tests/test_gates.py::TestG1Variants::test_each_column_has_both_hero_layouts PASSED [ 11%]
+tests/test_gates.py::TestG1Variants::test_hero_size_pixel_exact PASSED   [ 15%]
+tests/test_gates.py::TestG2Components::test_six_component_types PASSED   [ 19%]
+tests/test_gates.py::TestG2Components::test_step_variants_3_4_5 PASSED   [ 23%]
+tests/test_gates.py::TestG2Components::test_divider_size_1080x120 PASSED [ 26%]
+tests/test_gates.py::TestG2Components::test_cta_size_1080x600 PASSED     [ 30%]
+tests/test_gates.py::TestG2Components::test_cta_qr_is_placeholder_not_real_code PASSED [ 34%]
+tests/test_gates.py::TestG2Components::test_datacard_big_number_plus_caption PASSED [ 38%]
+tests/test_gates.py::TestG3Samples::test_three_sets_each_1_1_3 PASSED    [ 42%]
+tests/test_gates.py::TestG3Samples::test_sample_png_sizes_match_filenames PASSED [ 46%]
+tests/test_gates.py::TestG3Samples::test_samples_manifest_declares_fictional PASSED [ 50%]
+tests/test_gates.py::TestG4MaskSwap::test_image_areas_are_cover_fit_masks PASSED [ 53%]
+tests/test_gates.py::TestG4MaskSwap::test_swap_bbox_invariant_all_three_ratios PASSED [ 57%]
+tests/test_gates.py::TestG4MaskSwap::test_swap_screenshots_exist PASSED  [ 61%]
+tests/test_gates.py::TestG5Brand::test_official_colors_present PASSED    [ 65%]
+tests/test_gates.py::TestG5Brand::test_all_templates_have_editable_text_layers PASSED [ 69%]
+tests/test_gates.py::TestG5Brand::test_font_family_is_open_source_cjk_sans PASSED [ 73%]
+tests/test_gates.py::TestG6Limits::test_hero_title_16_chars_ok PASSED    [ 76%]
+tests/test_gates.py::TestG6Limits::test_hero_title_over_16_rejected_not_clipped PASSED [ 80%]
+tests/test_gates.py::TestG6Limits::test_secondary_name_over_4_rejected PASSED [ 84%]
+tests/test_gates.py::TestG6Limits::test_datacard_number_autoscale_shrinks PASSED [ 88%]
+tests/test_gates.py::TestG7Discipline::test_template_naming_pattern PASSED [ 92%]
+tests/test_gates.py::TestG7Discipline::test_no_external_image_refs_in_templates PASSED [ 96%]
+tests/test_gates.py::TestG7Discipline::test_png_exports_are_srgb_pixel_exact PASSED [100%]
+
+============================= 26 passed in 0.48s ==============================

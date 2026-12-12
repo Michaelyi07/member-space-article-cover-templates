@@ -1,0 +1,60 @@
+{
+  "baseline_mask_bbox": [
+    "560",
+    "0",
+    "340",
+    "383"
+  ],
+  "preserveAspectRatio": "xMidYMid slice",
+  "swaps": [
+    {
+      "ratio_tag": "1to1",
+      "source_size": [
+        400,
+        400
+      ],
+      "mask_bbox_after": [
+        "560",
+        "0",
+        "340",
+        "383"
+      ],
+      "preserveAspectRatio": "xMidYMid slice",
+      "aspect_swap_distortion": 0,
+      "screenshot": "swap-hero-1to1.png"
+    },
+    {
+      "ratio_tag": "3to4",
+      "source_size": [
+        600,
+        800
+      ],
+      "mask_bbox_after": [
+        "560",
+        "0",
+        "340",
+        "383"
+      ],
+      "preserveAspectRatio": "xMidYMid slice",
+      "aspect_swap_distortion": 0,
+      "screenshot": "swap-hero-3to4.png"
+    },
+    {
+      "ratio_tag": "16to9",
+      "source_size": [
+        1280,
+        720
+      ],
+      "mask_bbox_after": [
+        "560",
+        "0",
+        "340",
+        "383"
+      ],
+      "preserveAspectRatio": "xMidYMid slice",
+      "aspect_swap_distortion": 0,
+      "screenshot": "swap-hero-16to9.png"
+    }
+  ],
+  "aspect_swap_distortion": 0
+}

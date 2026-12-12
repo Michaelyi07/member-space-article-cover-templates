@@ -1,0 +1,23 @@
+{
+  "deliverable": "图文文章封面与配图模板：首图、次图与 6 类文内组件",
+  "brand_placeholder": "会员空间平台",
+  "all_copy_fictional": true,
+  "palette": {"primary": "#1F2A44", "secondary": "#E8DCC8", "accent": "#E4572E"},
+  "font": {"family": "Noto Sans SC", "license": "SIL Open Font License 1.1", "weights": [400, 500, 700], "files": "assets/fonts/"},
+  "templates": {
+    "hero": {"count": 10, "columns": ["platform_news", "member_stories", "event_preview", "resource_bulletin", "founder_podcast"], "layouts": ["left-text-right-image", "centered"], "size": "900x383", "title_max_chars": 16},
+    "secondary": {"count": 5, "size": "200x200", "name_max_chars": 4},
+    "components": {
+      "divider": "1080x120", "subheading": "1080x96", "quote": "1080x360",
+      "datacard": "1080x480", "steps": ["3", "4", "5"], "cta": "1080x600"
+    },
+    "component_types": 6,
+    "step_variants": [3, 4, 5]
+  },
+  "samples": ["samples/set-1", "samples/set-2", "samples/set-3"],
+  "per_set": {"hero": 1, "secondary": 1, "in_article_min": 3},
+  "mask_swap": {"ratios_tested": ["1:1", "3:4", "16:9"], "aspect_swap_distortion": 0, "evidence": "evidence/swap/"},
+  "usage_guide": "docs/usage_guide.pdf",
+  "gates": "evidence/gates_run.json",
+  "tests": {"framework": "pytest", "count": 26, "path": "tests/"}
+}

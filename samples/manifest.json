@@ -1,0 +1,38 @@
+{
+  "set-1": {
+    "column": "平台动态",
+    "hero_layout": "left-text-right-image",
+    "png_files": [
+      "hero-platform_news-left-text-right-image-900x383-v1.png",
+      "secondary-platform_news-200x200-v1.png",
+      "quote-1080x360-v1.png",
+      "datacard-1080x480-v1.png",
+      "divider-1080x120-v1.png"
+    ],
+    "all_copy_fictional": true
+  },
+  "set-2": {
+    "column": "会员故事",
+    "hero_layout": "centered",
+    "png_files": [
+      "hero-member_stories-centered-900x383-v1.png",
+      "secondary-member_stories-200x200-v1.png",
+      "subheading-1080x96-v1.png",
+      "steps-4-1080x560-v1.png",
+      "quote-1080x360-v1.png"
+    ],
+    "all_copy_fictional": true
+  },
+  "set-3": {
+    "column": "创始人播客",
+    "hero_layout": "left-text-right-image",
+    "png_files": [
+      "hero-founder_podcast-left-text-right-image-900x383-v1.png",
+      "secondary-founder_podcast-200x200-v1.png",
+      "datacard-1080x480-v1.png",
+      "steps-5-1080x560-v1.png",
+      "divider-1080x120-v1.png"
+    ],
+    "all_copy_fictional": true
+  }
+}
