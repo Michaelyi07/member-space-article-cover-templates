@@ -138,9 +138,19 @@ def brand_mark(x, y, light_bg=False, anchor="start", scale=1.0):
     return (text(x, y, LABEL, 14 * scale, c, 500, anchor)
             + f'<rect x="{x if anchor=="start" else x - 46*scale}" y="{y + 6*scale}" width="{46*scale}" height="{3*scale}" fill="{PALETTE["accent"]}"/>')
 
-def hero(col: dict, layout: str) -> str:
-    title = SAMPLE_TITLES[col["key"]]
-    assert len(title) <= HERO_TITLE_MAX
+# ------------------------------------------------------------ 校验（拒绝式，不裁切）
+def validate_hero_title(title: str) -> str:
+    if len(title) > HERO_TITLE_MAX:
+        raise ValueError(f"hero title too long: {len(title)} > {HERO_TITLE_MAX}")
+    return title
+
+def validate_secondary_name(name: str) -> str:
+    if len(name) > SECONDARY_NAME_MAX:
+        raise ValueError(f"secondary name too long: {len(name)} > {SECONDARY_NAME_MAX}")
+    return name
+
+def hero(col: dict, layout: str, title: str | None = None) -> str:
+    title = validate_hero_title(title if title is not None else SAMPLE_TITLES[col["key"]])
     parts = []
     if layout == "left-text-right-image":
         ix, iw = 560, HERO_W - 560          # 右侧图区 340×383 全高
@@ -172,9 +182,8 @@ def hero(col: dict, layout: str) -> str:
         parts.append(brand_mark(HERO_W // 2, HERO_H - 30, light_bg=True, anchor="middle"))
     return svg_open(HERO_W, HERO_H, f"首图 {col['name']} {layout} 900x383") + "".join(parts) + "</svg>\n"
 
-def secondary(col: dict) -> str:
-    name = col["short"]
-    assert len(name) <= SECONDARY_NAME_MAX
+def secondary(col: dict, name: str | None = None) -> str:
+    name = validate_secondary_name(name if name is not None else col["short"])
     parts = [
         f'<rect width="{SECONDARY_W}" height="{SECONDARY_H}" rx="28" fill="{col["color"]}"/>',
         motif(col["motif"], SECONDARY_W // 2 - 30, 52, 60, PALETTE["cream"]),

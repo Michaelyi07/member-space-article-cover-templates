@@ -141,18 +141,24 @@ class TestG5Brand:
         assert 'font-family="Noto Sans SC"' in (TPL / "divider-1080x120-v1.svg").read_text(encoding="utf-8")
 
 
-# ------------------------------------------------------------ 边界校验
+# ------------------------------------------------------------ 边界校验（直击 build 层，测试隔离闸）
 class TestG6Limits:
+    COL = {"key": "platform_news", "name": "平台动态", "short": "动态",
+           "color": "#1F2A44", "motif": "bars"}
+
     def test_hero_title_16_chars_ok(self):
-        vg.g6_limits()  # 不抛异常即通过（合法样例在函数内先行校验）
+        import build
+        build.hero(self.COL, "left-text-right-image", title="题" * 16)  # 恰 16 字不抛
 
     def test_hero_title_over_16_rejected_not_clipped(self):
-        r = vg.g6_limits()
-        assert r["rejected_over_limit"]["hero_17"] is True
+        import build
+        with pytest.raises(ValueError):
+            build.hero(self.COL, "left-text-right-image", title="题" * 17)  # 17 字拒绝
 
     def test_secondary_name_over_4_rejected(self):
-        r = vg.g6_limits()
-        assert r["rejected_over_limit"]["secondary_5"] is True
+        import build
+        with pytest.raises(ValueError):
+            build.secondary(self.COL, name="名" * 5)  # 5 字拒绝（>4）
 
     def test_datacard_number_autoscale_shrinks(self):
         import build

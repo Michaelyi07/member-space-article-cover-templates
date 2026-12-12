@@ -45,7 +45,10 @@ INTERNAL_PATTERNS = [
 ]
 TEXT_FILES = [
     "README.md", "manifest.json", "content.py", "build.py",
-    "tools/check_manifest.py", "docs/usage_guide.html",
+    "verification_log.md", "tests/test_gates.py",
+    "tools/check_manifest.py", "tools/verify_gates.py", "tools/svg_render.py",
+    "tools/make_samples.py", "tools/swap_evidence.py", "tools/make_guide.py",
+    "docs/usage_guide.html",
 ]
 
 

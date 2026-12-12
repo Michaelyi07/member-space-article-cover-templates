@@ -33,7 +33,7 @@ ALL_PASS
 $ python -m pytest tests/ -v
 tests/test_gates.py::TestG1Variants::test_hero_5_columns_2_layouts_900x383 PASSED [  3%]
 ...（26 项逐行输出）
-============================= 26 passed in 0.48s ==============================
+============================= 26 passed in 0.36s ==============================
 ```
 测试隔离说明：26 项测试全部为纯标准库几何/结构断言；AC4 的换图不变形由
 「蒙版框 bbox 数值不变 + preserveAspectRatio 恒为 xMidYMid slice」双重断言承载

@@ -301,7 +301,8 @@ def run_all(root: Path) -> dict:
     tpl = root / "templates"
     logs = [g1_variants(tpl), g2_components(tpl), g3_samples(root),
             g4_swap(root), g5_brand(tpl), g6_limits(), g7_naming(root)]
-    return {"root": str(root), "gates": logs,
+    # 落盘口径：root 只记目录名，不写本机绝对路径（脱敏内建，复跑可复现）
+    return {"root": root.name, "gates": logs,
             "all_pass": all(g["status"] == "PASS" for g in logs)}
 
 

@@ -1,5 +1,5 @@
 ============================= test session starts =============================
-platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0 -- <user-path>
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0 -- <user-path>\Administrator\.workbuddy\binaries\python\versions\3.13.12\python.exe
 cachedir: .pytest_cache
 rootdir: <repo-root>
 configfile: pytest.ini
@@ -33,4 +33,4 @@ tests/test_gates.py::TestG7Discipline::test_template_naming_pattern PASSED [ 92%
 tests/test_gates.py::TestG7Discipline::test_no_external_image_refs_in_templates PASSED [ 96%]
 tests/test_gates.py::TestG7Discipline::test_png_exports_are_srgb_pixel_exact PASSED [100%]
 
-============================= 26 passed in 0.48s ==============================
+============================= 26 passed in 0.36s ==============================

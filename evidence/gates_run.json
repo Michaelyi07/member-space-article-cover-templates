@@ -1,5 +1,5 @@
 {
-  "root": "<repo-root>",
+  "root": "2688_article_cover_templates",
   "gates": [
     {
       "gate": "G1_ac1_variants",
